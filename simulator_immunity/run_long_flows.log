@@ -1,0 +1,9 @@
+process_files_in_order:/mnt/woodgrp/cuidi/icnp2026/labeld_traces_with_attackes/2024_0317_mawilab_benign_combined_trace_labeled_v1.csv
+process_files_in_order:/mnt/woodgrp/cuidi/icnp2026/labeld_traces_with_attackes/ftp_bruteforce_imc_merged_v1.csv
+process_files_in_order:/mnt/woodgrp/cuidi/icnp2026/labeld_traces_with_attackes/slowloris_imc_merged_v1.csv
+process_files_in_order:/mnt/woodgrp/cuidi/icnp2026/labeld_traces_with_attackes/ssh_bruteforce_imc_merged_v1.csv
+Done. Long flows: 135821, Fwd flows: 861786
+input_file: /mnt/woodgrp/cuidi/icnp2026/labeld_traces_with_attackes/2024_0317_mawilab_benign_combined_trace_labeled_v1.csv, output_file: /mnt/woodgrp/cuidi/icnp2026/labeld_traces_with_attackes/2024_0317_mawilab_benign_combined_trace_labeled_v1_long_dir.csv
+input_file: /mnt/woodgrp/cuidi/icnp2026/labeld_traces_with_attackes/ftp_bruteforce_imc_merged_v1.csv, output_file: /mnt/woodgrp/cuidi/icnp2026/labeld_traces_with_attackes/ftp_bruteforce_imc_merged_v1_long_dir.csv
+input_file: /mnt/woodgrp/cuidi/icnp2026/labeld_traces_with_attackes/slowloris_imc_merged_v1.csv, output_file: /mnt/woodgrp/cuidi/icnp2026/labeld_traces_with_attackes/slowloris_imc_merged_v1_long_dir.csv
+input_file: /mnt/woodgrp/cuidi/icnp2026/labeld_traces_with_attackes/ssh_bruteforce_imc_merged_v1.csv, output_file: /mnt/woodgrp/cuidi/icnp2026/labeld_traces_with_attackes/ssh_bruteforce_imc_merged_v1_long_dir.csv
